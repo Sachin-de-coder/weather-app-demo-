@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-commerce</title>
+</head>
+<style>
+    .hidden{
+        display: none;
+    }
+</style>
+<body>
+    <div class="container">
+        <h1>Products</h1>
+        <div id="product-list">
+            <!-- product will dynamically added here by JS -->
+        </div>
+        <h2>Shopping Cart</h2>
+        <div id="cart-item">
+            <p id="empty-cart">your cart is empty.</p>
+        </div>
+        <div id="cart-total" class="hidden">
+            <p>Total: <span id="totalprice">$0.00</span></p>
+            <button id="cheakout-btn">Cheakout</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

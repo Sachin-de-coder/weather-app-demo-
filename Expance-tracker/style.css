@@ -1,0 +1,194 @@
+/* Reset default margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* Container */
+.container {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+h2 {
+  margin-top: 30px;
+  color: #555;
+}
+
+/* Input section */
+.input-value input {
+  padding: 10px;
+  width: calc(50% - 12px);
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-value input:focus {
+  border-color: #007BFF;
+}
+
+#input-btn {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: background-color 0.3s;
+}
+
+#input-btn:hover {
+  background-color: #218838;
+}
+
+/* Expense list */
+#inputfield {
+  margin-top: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#input-field li {
+  list-style: none;
+  margin-bottom: 12px;
+  background-color: #f1f1f1;
+  padding: 12px 15px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#input-field li p {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Delete Button */
+#input-field button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#input-field button:hover {
+  background-color: #c82333;
+}
+
+/* Total */
+#total-value {
+  font-weight: bold;
+  color: #333;
+  margin-left: 5px;
+}
+
+/* Clear Button */
+#clear-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #ffc107;
+  border: none;
+  color: #333;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#clear-btn:hover {
+  background-color: #e0a800;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .input-value input {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  #input-btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+/* Transition for fade-in effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Expense list items with animation */
+#input-field li {
+  animation: fadeIn 0.3s ease-in-out;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect on list */
+#input-field li:hover {
+  background-color: #e9ecef;
+}
+
+/* Font Awesome delete icon button */
+#input-field button {
+  background: transparent;
+  color: #dc3545;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 10px;
+  transition: color 0.2s ease;
+}
+
+#input-field button:hover {
+  color: #bd2130;
+}
+
+/* Optional: animated total-value change */
+#total-value {
+  display: inline-block;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.total-animate {
+  transform: scale(1.1);
+  color: #28a745;
+}
